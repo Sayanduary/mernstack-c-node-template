@@ -1,6 +1,9 @@
 #!/usr/bin/env sh
+#!/usr/bin/env sh
 
-export PATH="/home/sayan-dev/.nvm/versions/node/v24.15.0/bin:$PATH"
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
 
+npm run lint
 
 npm run lint:check
