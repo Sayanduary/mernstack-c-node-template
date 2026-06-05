@@ -1,28 +1,33 @@
 {
-  "name": "auth-service",
-  "version": "1.0.0",
-  "description": "The user management service",
-  "homepage": "https://github.com/Sayanduary/pizza-delivery-auth-service#readme",
-  "bugs": {
-    "url": "https://github.com/Sayanduary/pizza-delivery-auth-service/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Sayanduary/pizza-delivery-auth-service.git"
-  },
-  "license": "ISC",
-  "author": "Sayan Duary",
-  "type": "module",
-  "main": "index.js",
-  "scripts": {
-    "dev": "node src/server.js",
-    "format:fix": "npx prettier . --write",
-    "format:check": "npx prettier . --check",
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "devDependencies": {
-    "@types/node": "^25.9.1",
-    "prettier": "3.8.3",
-    "typescript": "^6.0.3"
-  }
+    "name": "auth-service",
+    "version": "1.0.0",
+    "description": "The user management service",
+    "homepage": "https://github.com/Sayanduary/pizza-delivery-auth-service#readme",
+    "bugs": {
+        "url": "https://github.com/Sayanduary/pizza-delivery-auth-service/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Sayanduary/pizza-delivery-auth-service.git"
+    },
+    "license": "ISC",
+    "author": "Sayan Duary",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "dev": "node src/server.js",
+        "lint:check": "eslint .",
+        "lint:fix": "eslint . --fix",
+        "format:fix": "npx prettier . --write",
+        "format:check": "npx prettier . --check",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "@types/node": "^25.9.1",
+        "eslint": "^10.4.1",
+        "prettier": "3.8.3",
+        "typescript": "^6.0.3",
+        "typescript-eslint": "^8.60.1"
+    }
 }
