@@ -1,7 +1,10 @@
 function welcome(name: string) {
-    console.log("Hello" + name);
+    const user = {
+        name: "Sayan",
+    };
 
-    return name;
+    return user.name;
+    welcome("Sayan");
 }
 
 welcome("Sayan");
