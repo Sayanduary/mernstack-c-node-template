@@ -1,8 +1,3 @@
-function welcome(name: string) {
-    const user = {
-        name: "Sayan",
-    };
-    return name + user.name;
-}
+import { Config } from "./config/index.js";
 
-welcome("Sayan");
+console.log(Config.PORT);
