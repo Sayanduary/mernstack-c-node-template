@@ -6,14 +6,29 @@ const logger = winston.createLogger({
     defaultMeta: {
         service: "auth-service",
     },
-    format: winston.format.json(),
+
+    format: winston.format.combine(
+        winston.format.timestamp(),
+        winston.format.json(),
+    ),
     transports: [
         new winston.transports.File({
             filename: "logs/error.log",
             level: "error",
+            format: winston.format.combine(
+                winston.format.timestamp(),
+                winston.format.json(),
+            ),
+            silent: false,
         }),
         new winston.transports.File({
+            level: "info",
             filename: "logs/combined.log",
+            format: winston.format.combine(
+                winston.format.timestamp(),
+                winston.format.json(),
+            ),
+            silent: false,
         }),
     ],
 });
@@ -25,6 +40,7 @@ if (Config.NODE_ENV !== "production") {
                 winston.format.timestamp(),
                 winston.format.json(),
             ),
+            silent: false,
         }),
     );
 }

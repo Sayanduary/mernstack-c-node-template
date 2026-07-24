@@ -6,6 +6,7 @@ const startServer = () => {
     const PORT = Config.PORT;
     try {
         app.listen(PORT, () => {
+            logger.warn("testing warninng");
             logger.info("Listening on PORT", { port: PORT });
         });
     } catch (error) {
